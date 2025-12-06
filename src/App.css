@@ -1,0 +1,151 @@
+html {
+  scroll-snap-type: y mandatory;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #050505;
+}
+
+.app {
+  height: 100vh;
+  background-color: #050505;
+  display: grid;
+  place-items: center;
+}
+
+/* khung giả mobile */
+.container {
+  position: relative;
+  height: 680px;
+  width: 380px;
+  border-radius: 30px;
+  overflow: auto;
+  scroll-behavior: smooth;
+  cursor: grab;
+  user-select: none;
+  scroll-snap-type: y mandatory;
+  background: radial-gradient(circle at top, #181818 0, #050505 55%);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.8);
+}
+
+/* ẩn thanh cuộn */
+.container::-webkit-scrollbar {
+  display: none;
+}
+
+.container {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* thanh nav trên */
+.top-navbar {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 52px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 18px;
+  z-index: 10;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.85), transparent);
+}
+
+.top-navbar h2 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #f9f9f9;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.7);
+  padding: 0;
+}
+
+.top-navbar h2 span {
+  font-weight: 700;
+  position: relative;
+  letter-spacing: 0.02em;
+}
+
+.top-navbar h2 span::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -3px;
+  width: 60%;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff3860, #ffb347);
+  transform: translateX(-50%);
+}
+
+.top-navbar .icon {
+  font-size: 18px;
+  color: #ffffff;
+  cursor: pointer;
+  filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.7));
+}
+
+/* thanh nav dưới */
+.bottom-navbar {
+  position: sticky;
+  bottom: 0;
+  width: 100%;
+  height: 52px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0 4px;
+  z-index: 20;
+  background: rgba(10, 10, 10, 0.96);
+  backdrop-filter: blur(16px);
+}
+
+.bottom-navbar .nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.bottom-navbar .icon {
+  font-size: 19px;
+  color: #c7c7c7;
+  transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.bottom-navbar .nav-item:hover .icon {
+  transform: translateY(-2px);
+}
+
+.bottom-navbar .plus {
+  background: #ffffff;
+  color: #111111;
+  padding: 6px 11px;
+  border-radius: 20px;
+  border-right: 4px solid #ff3355;
+  border-left: 4px solid #00f2ff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.bottom-navbar .item-name {
+  color: #c7c7c7;
+  font-size: 11px;
+}
+
+.bottom-navbar .active {
+  color: #ffffff;
+}
+
+.bottom-navbar .notification {
+  position: absolute;
+  top: 4px;
+  right: 40px;
+  background: #ff3355;
+  color: #ffffff;
+  font-size: 8px;
+  padding: 4px 5px;
+  border-radius: 999px;
+  min-width: 16px;
+  text-align: center;
+  border: 1px solid rgba(0, 0, 0, 0.5);
+}

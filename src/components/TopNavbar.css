@@ -1,0 +1,17 @@
+﻿.search-bar-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 10px
+}
+
+.search-bar-container input {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+    color: white;
+    outline: none;
+    padding: 5px;
+    width: 200px;
+    text-align: center
+}

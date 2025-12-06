@@ -1,0 +1,102 @@
+﻿.info-overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 75%; /* Covers 3/4 of the screen */
+    height: 100%;
+    background-color: #1a1a1a;
+    z-index: 200; /* Above Navbar */
+    transform: translateX(100%); /* Hidden by default */
+    transition: transform 0.3s ease-in-out;
+    color: white;
+    margin: -20px 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.info-overlay.visible {
+    transform: translateX(0); /* Slides in */
+}
+
+.overlay-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.close-icon {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.creator-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.creator-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.follow-btn {
+    background-color: #fe2c55;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    margin-left: auto;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.video-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.detail-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #a1a1a1;
+    font-size: 13px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    text-align: center;
+    background-color: #2f2f2f;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.stat-box {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-box strong {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.stat-box span {
+    font-size: 10px;
+    color: #a1a1a1;
+    text-transform: uppercase;
+}
